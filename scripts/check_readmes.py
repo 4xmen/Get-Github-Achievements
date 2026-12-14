@@ -136,16 +136,27 @@ def check_structure():
                       line_of(text, match.start()))
 
 
-check_links()
-check_language_tables()
-check_structure()
+def main():
+    check_links()
+    check_language_tables()
+    check_structure()
 
-in_actions = os.environ.get('GITHUB_ACTIONS') == 'true'
-for level, problems in (('warning', warnings), ('error', errors)):
-    for path, line, message in problems:
-        print(f'::{level} file={path},line={line}::{message}' if in_actions else f'{path}:{line}: {level}: {message}')
+    in_actions = os.environ.get('GITHUB_ACTIONS') == 'true'
+    for level, problems in (('warning', warnings), ('error', errors)):
+        for path, line, message in problems:
+            print(
+                f'::{level} file={path},line={line}::{message}'
+                if in_actions
+                else f'{path}:{line}: {level}: {message}'
+            )
 
-if errors:
-    print(f'\n{len(errors)} problem(s) found.')
-    sys.exit(1)
-print('All links, language tables and tutorial folders are OK.')
+    if errors:
+        print(f'\n{len(errors)} problem(s) found.')
+        return 1
+
+    print('All links, language tables and tutorial folders are OK.')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
