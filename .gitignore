@@ -9,3 +9,7 @@ Thumbs.db
 
 # Node (package.json only holds metadata)
 node_modules/
+
+# Python
+__pycache__/
+*.py[cod]

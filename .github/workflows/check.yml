@@ -21,3 +21,5 @@ jobs:
       - uses: actions/checkout@v4
       - name: Check links and language tables
         run: python3 scripts/check_readmes.py
+      - name: Unit tests for the check
+        run: python3 -m unittest discover -s tests -v

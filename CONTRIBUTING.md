@@ -50,6 +50,7 @@ Found a problem but can't fix it? [Open an issue](https://github.com/4xmen/Get-G
 | `assets/img/btn.png`, `assets/img/btn-<code>.png` | "How to get" button, English and translated (optional) |
 | `assets/badges/` | Achievement badge images |
 | `scripts/check_readmes.py` | The check that runs on every Pull Request |
+| `tests/` | Unit tests for the check: `python3 -m unittest discover -s tests` |
 | `.github/` | Workflow, code owners, issue and Pull Request templates |
 
 ### Achievements

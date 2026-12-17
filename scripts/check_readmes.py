@@ -17,7 +17,6 @@ import sys
 from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.chdir(ROOT)
 REPO_BLOB = 'https://github.com/4xmen/Get-Github-Achievements/blob/main/'
 LINK = re.compile(r'(?:\]\(|src=["\']|href=["\']|srcset=["\'])([^)"\'\s]*)')
 CODE_BLOCK = re.compile(r'^[ \t]*```.*?^[ \t]*```', re.S | re.M)
@@ -136,16 +135,28 @@ def check_structure():
                       line_of(text, match.start()))
 
 
-check_links()
-check_language_tables()
-check_structure()
+def main():
+    os.chdir(ROOT)
+    check_links()
+    check_language_tables()
+    check_structure()
 
-in_actions = os.environ.get('GITHUB_ACTIONS') == 'true'
-for level, problems in (('warning', warnings), ('error', errors)):
-    for path, line, message in problems:
-        print(f'::{level} file={path},line={line}::{message}' if in_actions else f'{path}:{line}: {level}: {message}')
+    in_actions = os.environ.get('GITHUB_ACTIONS') == 'true'
+    for level, problems in (('warning', warnings), ('error', errors)):
+        for path, line, message in problems:
+            print(
+                f'::{level} file={path},line={line}::{message}'
+                if in_actions
+                else f'{path}:{line}: {level}: {message}'
+            )
 
-if errors:
-    print(f'\n{len(errors)} problem(s) found.')
-    sys.exit(1)
-print('All links, language tables and tutorial folders are OK.')
+    if errors:
+        print(f'\n{len(errors)} problem(s) found.')
+        return 1
+
+    print('All links, language tables and tutorial folders are OK.')
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main())
