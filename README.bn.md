@@ -1,43 +1,35 @@
-<!-- <div align="center"> -->
-
 ## ভাষা
 
 <div align="center">
-
-[![en](https://img.shields.io/badge/Lang-English-blue.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/master/README.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![ar](https://img.shields.io/badge/Lang-Arabic-black.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/master/README.ar.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![fa](https://img.shields.io/badge/Lang-Persian-green.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/master/README.fa.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![de](https://img.shields.io/badge/Lang-Deutsch-yellow.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/master/README.de.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![fr](https://img.shields.io/badge/Lang-French-orange.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/master/README.fr.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![ru](https://img.shields.io/badge/Lang-Russian-orange.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/master/README.ru.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![tr](https://img.shields.io/badge/Lang-Turkish-red.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.tr.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![nl](https://img.shields.io/badge/Lang-Dutch-green.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.nl.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![cn](https://img.shields.io/badge/Lang-Chinese-blue?color=%23FF0000)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.chs.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![es](https://img.shields.io/badge/Lang-Spanish-green.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.es.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![id](https://img.shields.io/badge/Lang-Indonesian-purple.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.id.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![hin](https://img.shields.io/badge/Lang-Hindi-orange.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.hin.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![ja](https://img.shields.io/badge/Lang-Japanese-white.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.ja.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![am](https://img.shields.io/badge/Lang-Armenia-crimson.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.am.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![sw](https://img.shields.io/badge/Lang-Swahili-darkgreen.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/main/README.sw.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![pt](https://img.shields.io/badge/Lang-Portuguese-blue.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/master/README.pt.md)
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-[![bn](https://img.shields.io/badge/Lang-Bengali-black.svg)](https://github.com/4xmen/Get-Github-Achievements/blob/master/README.bn.md)
-
+    <table>
+    <tr>
+        <td align="center"><a href="README.md"><img src="https://img.shields.io/badge/Lang-English-blue.svg" alt="en"></a></td>
+        <td align="center"><a href="README.fa.md"><img src="https://img.shields.io/badge/Lang-Persian-green.svg" alt="fa"></a></td>
+        <td align="center"><a href="README.ar.md"><img src="https://img.shields.io/badge/Lang-Arabic-black.svg" alt="ar"></a></td>
+        <td align="center"><a href="README.de.md"><img src="https://img.shields.io/badge/Lang-German-yellow.svg" alt="de"></a></td>
+        <td align="center"><a href="README.fr.md"><img src="https://img.shields.io/badge/Lang-French-orange.svg" alt="fr"></a></td>
+        <td align="center"><a href="README.ru.md"><img src="https://img.shields.io/badge/Lang-Russian-orange.svg" alt="ru"></a></td>
+    </tr>
+    <tr>
+        <td align="center"><a href="README.tr.md"><img src="https://img.shields.io/badge/Lang-Turkish-red.svg" alt="tr"></a></td>
+        <td align="center"><a href="README.nl.md"><img src="https://img.shields.io/badge/Lang-Dutch-green.svg" alt="nl"></a></td>
+        <td align="center"><a href="README.chs.md"><img src="https://img.shields.io/badge/Lang-Chinese-red.svg" alt="zh"></a></td>
+        <td align="center"><a href="README.es.md"><img src="https://img.shields.io/badge/Lang-Spanish-green.svg" alt="es"></a></td>
+        <td align="center"><a href="README.id.md"><img src="https://img.shields.io/badge/Lang-Indonesian-purple.svg" alt="id"></a></td>
+        <td align="center"><a href="README.hin.md"><img src="https://img.shields.io/badge/Lang-Hindi-orange.svg" alt="hi"></a></td>
+    </tr>
+    <tr>
+        <td align="center"><a href="README.ja.md"><img src="https://img.shields.io/badge/Lang-Japanese-white.svg" alt="ja"></a></td>
+        <td align="center"><a href="README.am.md"><img src="https://img.shields.io/badge/Lang-Armenian-crimson.svg" alt="hy"></a></td>
+        <td align="center"><a href="README.sw.md"><img src="https://img.shields.io/badge/Lang-Swahili-darkgreen.svg" alt="sw"></a></td>
+        <td align="center"><a href="README.pt.md"><img src="https://img.shields.io/badge/Lang-Portuguese-blue.svg" alt="pt"></a></td>
+        <td align="center"><a href="README.bn.md"><img src="https://img.shields.io/badge/Lang-Bengali-black.svg" alt="bn"></a></td>
+        <td align="center"><a href="README.vi.md"><img src="https://img.shields.io/badge/Lang-Vietnamese-red.svg" alt="vi"></a></td>
+    </tr>
+    <tr>
+        <td align="center"><a href="README.pl.md"><img src="https://img.shields.io/badge/Lang-Polish-red.svg" alt="pl"></a></td>
+    </tr>
+    </table>
 </div>
 
 # গিটহাব অর্জন 🏆
@@ -86,7 +78,7 @@
 <br>
 
 <div align="center"  >
-<a href="assets/steps-hin/README.quickdraw-hin.md">
+<a href="assets/steps-bn/README.quickdraw-bn.md">
 <img width="296" src="assets/badges/Quickdraw.png" alt="QuickDraw-Pin">
 </a>
 </div>
@@ -98,13 +90,13 @@
 
 #### - আপনার যদি আরও সাহায্যের প্রয়োজন হয়, তাহলে এই কৃতিত্ব পাওয়ার বিষয়ে ধাপে ধাপে টিউটোরিয়াল পেতে কিভাবে পেতে হবে বোতামে ক্লিক করুন।
 
-<div align="center"><a href="assets/steps-bn/README.quickdraw-bn.md"><img src="assets/img/btn.png" alt=""></a></div>
+<div align="center"><a href="assets/steps-bn/README.quickdraw-bn.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
 <hr>
 
 <br>
 
 <div align="center"  >
-<a href="assets/steps-hin/README.yolo-hin.md">
+<a href="assets/steps-bn/README.yolo-bn.md">
 <img width="296" src="assets/badges/Yolo.png" alt="Yolo-Pin">
 </a>
 </div>
@@ -116,31 +108,31 @@
 
 #### - আপনার যদি আরও সাহায্যের প্রয়োজন হয়, এই কৃতিত্বটি পাওয়ার জন্য ধাপে ধাপে টিউটোরিয়াল পেতে কিভাবে পেতে হবে বোতামে ক্লিক করুন।
 
-<div align="center"><a href="assets/steps-bn/README.yolo-bn.md"><img src="assets/img/btn.png" alt=""></a></div>
+<div align="center"><a href="assets/steps-bn/README.yolo-bn.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
 <hr>
 
 <br>
 
 <div align="center"  >
-<a href="assets/steps-hin/README.galaxy-brain-hin.md">
+<a href="assets/steps-bn/README.galaxy-brain-bn.md">
 <img width="296" src="assets/badges/GalaxyBrain.png" alt="GalaxyBrain-Pin">
 </a>
 </div>
 <hr>
 
-##  Galaxy Brain কিভাবে অর্জন করা যায় 
+## Galaxy Brain কিভাবে অর্জন করা যায়
 
-###  Galaxy Brain আগের দুটি অর্জনের চেয়ে এটি অর্জন করা আরও কঠিন। এটি অর্জন করার জন্য, আপনাকে অন্যান্য GitHub ব্যবহারকারীদের জন্য আপনার প্রয়োজনীয় একই পদক্ষেপগুলি অতিক্রম করতে হবে। আপনাকে অবশ্যই: একটি আলোচনার উত্তর দিতে হবে (দুবার গৃহীত উত্তর পেয়েছি)
+### Galaxy Brain আগের দুটি অর্জনের চেয়ে এটি অর্জন করা আরও কঠিন। এটি অর্জন করার জন্য, আপনাকে অন্যান্য GitHub ব্যবহারকারীদের জন্য আপনার প্রয়োজনীয় একই পদক্ষেপগুলি অতিক্রম করতে হবে। আপনাকে অবশ্যই: একটি আলোচনার উত্তর দিতে হবে (দুবার গৃহীত উত্তর পেয়েছি)
 
 #### - আপনার যদি আরও সাহায্যের প্রয়োজন হয়, কিভাবে এই অর্জনটি পেতে হয় তার একটি ধাপে ধাপে টিউটোরিয়াল পেতে How to Get বাটনে ক্লিক করুন।
 
-<div align="center"><a href="assets/steps-bn/README.galaxy-brain-bn.md"><img src="assets/img/btn.png" alt=""></a></div>
+<div align="center"><a href="assets/steps-bn/README.galaxy-brain-bn.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
 <hr>
 
 <br>
 
 <div align="center"  >
-<a href="assets/steps-hin/README.pull-shark-hin.md">
+<a href="assets/steps-bn/README.pull-shark-bn.md">
 <img width="296" src="assets/badges/PullShark.png" alt="PullShark-Pin">
 </a>
 </div>
@@ -152,13 +144,13 @@
 
 #### - আপনার যদি আরও সাহায্যের প্রয়োজন হয়, তাহলে কিভাবে এই অর্জনটি পেতে হয় তার একটি ধাপে ধাপে টিউটোরিয়াল পেতে How to Get বাটনে ক্লিক করুন।
 
-<div align="center"><a href="assets/steps-bn/README.pull-shark-bn.md"><img src="assets/img/btn.png" alt=""></a></div>
+<div align="center"><a href="assets/steps-bn/README.pull-shark-bn.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
 <hr>
 
 <br>
 
 <div align="center"  >
-<a href="assets/steps-hin/README.starstruck-hin.md">
+<a href="assets/steps-bn/README.starstruck-bn.md">
 <img width="296" src="assets/badges/Starstruck.png" alt="Starstruck-Pin">
 </a>
 </div>
@@ -170,13 +162,13 @@
 
 #### - আপনার যদি আরও সাহায্যের প্রয়োজন হয়, এই কৃতিত্বটি পাওয়ার জন্য ধাপে ধাপে টিউটোরিয়াল পেতে কিভাবে পেতে হবে বোতামে ক্লিক করুন।
 
-<div align="center"><a href="assets/steps-bn/README.starstruck-bn.md"><img src="assets/img/btn.png" alt=""></a></div>
+<div align="center"><a href="assets/steps-bn/README.starstruck-bn.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
 <hr>
 
 <br>
 
 <div align="center"  >
-<a href="assets/steps-hin/README.pair-extraordinaire-hin.md">
+<a href="assets/steps-bn/README.pair-extraordinaire-bn.md">
 <img width="296" src="assets/badges/PairExtraordinaire.png" alt="PairExtraordinaire-Pin">
 </a>
 </div>
@@ -188,13 +180,13 @@
 
 #### - আপনার যদি আরও সাহায্যের প্রয়োজন হয়, এই কৃতিত্বটি পাওয়ার জন্য ধাপে ধাপে টিউটোরিয়াল পেতে কিভাবে পেতে হবে বোতামে ক্লিক করুন।
 
-<div align="center"><a href="assets/steps-bn/README.pair-extraordinaire-bn.md"><img src="assets/img/btn.png" alt=""></a></div>
+<div align="center"><a href="assets/steps-bn/README.pair-extraordinaire-bn.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
 <hr>
 
 <br>
 
 <div align="center"  >
-<a href="assets/steps-hin/README.publicsponsor-hin.md">
+<a href="assets/steps-bn/README.publicsponsor-bn.md">
 <img width="296" src="assets/badges/PublicSponsor.png" alt="PublicSponsor-Pin">
 </a>
 </div>
@@ -204,9 +196,9 @@
 
 ### আপনি শুধুমাত্র একটি ওপেন সোর্স অবদানকারী অবদান করতে হবে.
 
-#### -  আপনার যদি আরও সাহায্যের প্রয়োজন হয়, তাহলে এই কৃতিত্ব পাওয়ার বিষয়ে ধাপে ধাপে টিউটোরিয়াল পেতে কিভাবে পেতে হবে বোতামে ক্লিক করুন।
+#### - আপনার যদি আরও সাহায্যের প্রয়োজন হয়, তাহলে এই কৃতিত্ব পাওয়ার বিষয়ে ধাপে ধাপে টিউটোরিয়াল পেতে কিভাবে পেতে হবে বোতামে ক্লিক করুন।
 
-<div align="center"><a href="assets/steps-bn/README.publicsponsor-bn.md"><img src="assets/img/btn.png" alt=""></a></div>
+<div align="center"><a href="assets/steps-bn/README.publicsponsor-bn.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
 
 <hr>
 
@@ -217,9 +209,7 @@
 <br>
 
 <div align="center"  >
-<a href="">
 <img width="296" src="assets/badges/HeartOnYourSleeve.png" alt="HeartOnYourSleeve-Pin">
-</a>
 </div>
 <hr>
 
@@ -256,11 +246,12 @@
 ## Mars 2020 অবদানকারী
 
 ### মার্স 2020 হেলিকপ্টার মিশনে ব্যবহৃত একটি সংগ্রহস্থলে অবদান রাখা কোড
+
 <hr>
 
 <div align="center"  >
 <a href="https://archiveprogram.github.com/">
-<img width="296" src="assets/badges/Arctic-Code-Vault-Contributor.png" alt="Mars 2020 Contributor">
+<img width="296" src="assets/badges/Arctic-Code-Vault-Contributor.png" alt="Arctic Code Vault Contributor">
 </a>
 </div>
 <hr>
@@ -291,7 +282,7 @@
 
 <div align="center">
 <img src="assets/badges/Quickdraw.png" width="150" alt="">
-<h4>Quikdraw এর স্কিন টোন সংস্করণ</h4>
+<h4>Quickdraw এর স্কিন টোন সংস্করণ</h4>
 <img src="assets/badges/quickdraw-skin.png" alt="">
 </div>
 
@@ -300,15 +291,16 @@
 <br>
 
 # হাইলাইট ব্যাজ ✨
+
 <br>
 
-| ব্যাজ | নাম | থেকে পেতে |
-| :-: | :-: | :-: |
-| ![pro-black](https://user-images.githubusercontent.com/65187002/173065669-d1fdb5a7-8895-43cc-8dea-72a511a37e86.svg#gh-light-mode-only) ![pro-white](https://user-images.githubusercontent.com/65187002/173065531-57dbf8b1-7eb7-4d46-81bf-f2d18c7c9112.svg#gh-dark-mode-only) | Pro | उपयोग [GitHub Pro](https://docs.github.com/en/get-started/learning-about-github/githubs-products#github-pro) |
-| ![developer-program-member-dark](https://user-images.githubusercontent.com/65187002/173079579-3c393d22-7a13-4e7d-87b8-341fb613d52b.svg#gh-dark-mode-only)![developer-program-member-light](https://user-images.githubusercontent.com/65187002/173079614-33f43a97-1cc2-4228-85e3-ef43836e17c2.svg#gh-light-mode-only) | Developer Program Member | এর নিবন্ধিত সদস্য হন [GitHub Developer Program](https://docs.github.com/en/developers/overview/github-developer-program) |
-| ![security-bug-bounty-hunter-dark](https://user-images.githubusercontent.com/65187002/173081624-93e3cf1f-50b7-45a4-82b7-1954f66368b9.svg#gh-dark-mode-only)![security-bug-bounty-hunter-light](https://user-images.githubusercontent.com/65187002/173081657-e500d72c-9247-44c2-a3d3-2deff30e1ae7.svg#gh-light-mode-only) | Security Bug Bounty Hunter | নিরাপত্তা সমাধান খুঁজে পেতে সাহায্য করেছে [GitHub Security](https://bounty.github.com/) |
-| ![github-campus-expert-dark](https://user-images.githubusercontent.com/65187002/173082819-b3625c23-bfd6-4492-b828-56ed91c45f52.svg#gh-dark-mode-only)![github-campus-expert-light](https://user-images.githubusercontent.com/65187002/173082836-08be81fe-13b7-4acf-9096-e5241d76f237.svg#gh-light-mode-only) | GitHub Campus Expert | অংশগ্রহণ [GitHub Campus Program](https://education.github.com/experts) |
-| ![security-advisory-credit-dark](https://user-images.githubusercontent.com/65187002/173084051-79a0a626-1c1a-4d60-afdf-50ad001d7b21.svg#gh-dark-mode-only)![security-advisory-credit-light](https://user-images.githubusercontent.com/65187002/173084071-5f321da2-b2a9-490b-a524-1b21fa384d7e.svg#gh-light-mode-only) | Security advisory credit | আপনার নিরাপত্তা পরামর্শ দায়ের করুন [GitHub Advisory Database](https://github.com/advisories) গৃহীত |
+|                                                                                                                                                          ব্যাজ                                                                                                                                                           |            নাম             |                                                        থেকে পেতে                                                         |
+|:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------------:|:------------------------------------------------------------------------------------------------------------------------:|
+|                       ![pro-black](https://user-images.githubusercontent.com/65187002/173065669-d1fdb5a7-8895-43cc-8dea-72a511a37e86.svg#gh-light-mode-only) ![pro-white](https://user-images.githubusercontent.com/65187002/173065531-57dbf8b1-7eb7-4d46-81bf-f2d18c7c9112.svg#gh-dark-mode-only)                       |            Pro             |       उपयोग [GitHub Pro](https://docs.github.com/en/get-started/learning-about-github/githubs-products#github-pro)       |
+|   ![developer-program-member-dark](https://user-images.githubusercontent.com/65187002/173079579-3c393d22-7a13-4e7d-87b8-341fb613d52b.svg#gh-dark-mode-only)![developer-program-member-light](https://user-images.githubusercontent.com/65187002/173079614-33f43a97-1cc2-4228-85e3-ef43836e17c2.svg#gh-light-mode-only)   |  Developer Program Member  | এর নিবন্ধিত সদস্য হন [GitHub Developer Program](https://docs.github.com/en/developers/overview/github-developer-program) |
+| ![security-bug-bounty-hunter-dark](https://user-images.githubusercontent.com/65187002/173081624-93e3cf1f-50b7-45a4-82b7-1954f66368b9.svg#gh-dark-mode-only)![security-bug-bounty-hunter-light](https://user-images.githubusercontent.com/65187002/173081657-e500d72c-9247-44c2-a3d3-2deff30e1ae7.svg#gh-light-mode-only) | Security Bug Bounty Hunter |                 নিরাপত্তা সমাধান খুঁজে পেতে সাহায্য করেছে [GitHub Security](https://bounty.github.com/)                  |
+|       ![github-campus-expert-dark](https://user-images.githubusercontent.com/65187002/173082819-b3625c23-bfd6-4492-b828-56ed91c45f52.svg#gh-dark-mode-only)![github-campus-expert-light](https://user-images.githubusercontent.com/65187002/173082836-08be81fe-13b7-4acf-9096-e5241d76f237.svg#gh-light-mode-only)       |    GitHub Campus Expert    |                          অংশগ্রহণ [GitHub Campus Program](https://education.github.com/experts)                          |
+|   ![security-advisory-credit-dark](https://user-images.githubusercontent.com/65187002/173084051-79a0a626-1c1a-4d60-afdf-50ad001d7b21.svg#gh-dark-mode-only)![security-advisory-credit-light](https://user-images.githubusercontent.com/65187002/173084071-5f321da2-b2a9-490b-a524-1b21fa384d7e.svg#gh-light-mode-only)   |  Security advisory credit  |           আপনার নিরাপত্তা পরামর্শ দায়ের করুন [GitHub Advisory Database](https://github.com/advisories) গৃহীত            |
 
 # অধিক তথ্য ℹ
 
@@ -316,8 +308,4 @@
 
 #### আপনি নীচে GitHub ব্যাজ সম্পর্কে আরও তথ্য পেতে পারেন [link](https://docs.github.com/en/অ্যাকাউন্ট-এবং-প্রোফাইল/আপনার Github প্রোফাইল সেট আপ এবং পরিচালনা করা/আপনার প্রোফাইল কাস্টমাইজ করা/আপনার প্রোফাইল ব্যক্তিগতকরণ#আপনার প্রোফাইলে ব্যাজগুলি প্রদর্শন করা)।
 
-<!-- </div> -->
 <br>
-
-####          
-
