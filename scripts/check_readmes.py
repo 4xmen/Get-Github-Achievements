@@ -17,7 +17,6 @@ import sys
 from urllib.parse import unquote
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-os.chdir(ROOT)
 REPO_BLOB = 'https://github.com/4xmen/Get-Github-Achievements/blob/main/'
 LINK = re.compile(r'(?:\]\(|src=["\']|href=["\']|srcset=["\'])([^)"\'\s]*)')
 CODE_BLOCK = re.compile(r'^[ \t]*```.*?^[ \t]*```', re.S | re.M)
@@ -137,6 +136,7 @@ def check_structure():
 
 
 def main():
+    os.chdir(ROOT)
     check_links()
     check_language_tables()
     check_structure()
