@@ -9,7 +9,7 @@
 
 ## How to get Starstruck GitHub achievement step by step :
 
-### 1. You only need 16 stars for each project registered to your username. Receive from other users on your organization or repository .
+### 1. You need 16 stars from other users on one repository. The repository can belong to you or your organization.
 
 <div align="center">
 <img width="700" src="../img/starstruck/starstruck-step1.png" alt="starstruck-step1.png">

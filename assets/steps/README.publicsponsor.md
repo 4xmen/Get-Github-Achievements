@@ -14,19 +14,19 @@
 <a href="https://github.com/sponsors"><img width="700" src="../img/public-sponsor/sponsor-step1.png" alt="public-sponsor-step1.png"></a>
 </div>
 
-### 2. You can see a list of developers that you can donate them here .(You can being sponsored of any GitHub users who have sponsored button on them pages.)
+### 2. Here you can see a list of developers you can donate to. (You can sponsor any GitHub user who has a Sponsor button on their profile.)
 
 <div align="center">
 <img width="700" src="../img/public-sponsor/sponsor-step2.png" alt="public-sponsor-step2.png">
 </div>
 
-### 3. After you found a person to being sponsored . you can see a page to select how much you want to donate per month.
+### 3. After you choose someone to sponsor, you will see a page where you can select how much you want to donate per month.
 
 <div align="center">
 <img width="700" src="../img/public-sponsor/sponsor-step3.png" alt="public-sponsor-step3.png">
 </div>
 
-### 4. There is a form to payment here , after your payment finish . You can see your badge in your profile (in Beta version 30 countries have payment methods for now).
+### 4. Fill in your billing information and complete the payment. After that, you can see the badge on your profile.
 
 <div align="center">
 <img width="700" src="../img/public-sponsor/sponsor-step4.png" alt="public-sponsor-step4.png">

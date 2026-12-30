@@ -15,7 +15,7 @@
 <img width="700" src="../img/yolo/yolo-step1.png" alt="yolo-step1.png">
 </div>
 
-### 2. Second, you need to go to the collaborators category and in this section, invite an account that you have access to the repository.
+### 2. Second, open the Collaborators section, click Add people, and invite another user to the repository.
 
 <div align="center">
 <img width="700" src="../img/yolo/yolo-step2.png" alt="yolo-step2.png">
@@ -52,7 +52,7 @@
 <img width="700" src="../img/yolo/yolo-step7.png" alt="yolo-step7.png">
 </div>
 
-### 8. At last, Check that your Reviewer and Then click on Merge pull request.
+### 8. Finally, check that your Reviewer is listed, then click on Merge pull request before they review it.
 
 <div align="center">
 <img width="700" src="../img/yolo/yolo-step8.png" alt="yolo-step8.png">
