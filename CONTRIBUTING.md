@@ -94,6 +94,7 @@ A few older codes are not ISO codes: `chs` is Chinese, `hin` is Hindi and `am` i
 | Bengali | `bn` | `README.bn.md` | `assets/steps-bn/` |
 | Vietnamese | `vi` | `README.vi.md` | `assets/steps-vi/` |
 | Polish | `pl` | `README.pl.md` | `assets/steps-pl/` |
+| Filipino | `tl` | `README.tl.md` | `assets/steps-tl/` |
 
 ## Adding a new language
 

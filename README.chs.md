@@ -28,6 +28,7 @@
     </tr>
     <tr>
         <td align="center"><a href="README.pl.md"><img src="https://img.shields.io/badge/Lang-Polish-red.svg" alt="pl"></a></td>
+        <td align="center"><a href="README.tl.md"><img src="https://img.shields.io/badge/Lang-Filipino-blue.svg" alt="tl"></a></td>
     </tr>
     </table>
 </div>
