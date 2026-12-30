@@ -89,9 +89,9 @@
 
 ### Isa ang Quickdraw sa mga pinakamadaling makuhang achievement. Ilang hakbang lang ang kailangan. Para makuha ito, dapat mong isara ang isang issue / pull request sa loob ng 5 minuto mula nang buksan ito.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang How to Get button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
-<div align="center"><a href="assets/steps-tl/README.quickdraw-tl.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
+<div align="center"><a href="assets/steps-tl/README.quickdraw-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
 
 <br>
@@ -107,9 +107,9 @@
 
 ### Isa ang Yolo sa mga pinakamagandang achievement ng GitHub, at talagang nakakaganda ito sa iyong GitHub profile. Para makuha ito, kailangan mong mag-merge ng pull request nang walang review.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang How to Get button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
-<div align="center"><a href="assets/steps-tl/README.yolo-tl.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
+<div align="center"><a href="assets/steps-tl/README.yolo-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
 
 <br>
@@ -125,9 +125,9 @@
 
 ### Mas mahirap makuha ang Galaxy Brain kaysa sa naunang dalawang achievement dahil kailangan mo ng ibang GitHub user. Para makuha ito, sumagot ng mga tanong sa Q&A category ng Discussions ng isang pampublikong repository, at dapat mamarkahan bilang tinanggap na sagot (accepted answer) ang dalawa sa mga sagot mo.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang How to Get button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
-<div align="center"><a href="assets/steps-tl/README.galaxy-brain-tl.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
+<div align="center"><a href="assets/steps-tl/README.galaxy-brain-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
 
 <br>
@@ -143,9 +143,9 @@
 
 ### Para makuha ang Pull Shark, kailangan mo ng 2 pull request na na-merge. Pagkatapos nito, makukuha mo ang Pull Shark badge.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang How to Get button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
-<div align="center"><a href="assets/steps-tl/README.pull-shark-tl.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
+<div align="center"><a href="assets/steps-tl/README.pull-shark-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
 
 <br>
@@ -161,9 +161,9 @@
 
 ### Simple lang makuha ang Starstruck at kaunti lang ang mga hakbang. Makukuha mo ito kapag umabot sa 16 na star ang isang repository sa iyong account. Kahit na-transfer lang ang repository, matatanggap mo pa rin ang badge.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang How to Get button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
-<div align="center"><a href="assets/steps-tl/README.starstruck-tl.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
+<div align="center"><a href="assets/steps-tl/README.starstruck-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
 
 <br>
@@ -179,9 +179,9 @@
 
 ### Makukuha mo ang Pair Extraordinaire badge kapag naging co-author ka sa isang pull request na na-merge.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang How to Get button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
-<div align="center"><a href="assets/steps-tl/README.pair-extraordinaire-tl.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
+<div align="center"><a href="assets/steps-tl/README.pair-extraordinaire-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
 
 <br>
@@ -197,9 +197,9 @@
 
 ### Kailangan mo lang mag-donate sa isang open-source contributor.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang How to Get button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
-<div align="center"><a href="assets/steps-tl/README.publicsponsor-tl.md"><img src="assets/img/btn.png" alt="How to get"></a></div>
+<div align="center"><a href="assets/steps-tl/README.publicsponsor-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 
 <hr>
 
