@@ -36,7 +36,7 @@
 </div>
 
 
-### 5. Ngayon, i-push ang branch, tingnan ang repository mo sa GitHub, at magdagdag ng Assignees. Pagkatapos, i-click ang Merge pull request button (ibibigay ang Pair Extraordinaire sa parehong account: sa iyo at sa co-author mo).
+### 5. Ngayon, i-push ang branch at gumawa ng pull request sa iyong repository sa GitHub. Magdagdag ng Assignees, pagkatapos ay i-click ang Merge pull request button (makukuha ninyong dalawa ng co-author mo ang Pair Extraordinaire).
 
 <div align="center">
 <img width="700" src="../img/pair-extraordinaire/pair-step5.png" alt="pair-extraordinaire-step5.png">

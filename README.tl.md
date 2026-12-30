@@ -66,7 +66,7 @@
 
 # Mga Achievement at Pagpapakita ng mga Ito 🏅
 
-#### Ang mga achievement ay mga pin na ibinibigay ng GitHub sa iyong account bilang gantimpala sa ilang partikular na aktibidad. Makikita ang mga ito sa iyong profile. Nagpapaganda ang mga ito sa iyong GitHub account at maaaring magpakita kung gaano ka kaaktibo.
+#### Ang mga achievement ay mga pin na ibinibigay ng GitHub sa iyong account bilang gantimpala sa ilang partikular na aktibidad. Makikita ang mga ito sa iyong profile. Nagpapaganda ang mga ito ng iyong GitHub account at maaaring magpakita kung gaano ka kaaktibo.
 
 #### Kung ayaw mong ipakita ang mga achievement sa iyong profile, maaari mo itong i-off sa iyong [profile settings](https://github.com/settings).
 
@@ -87,7 +87,7 @@
 
 ## Paano Makuha ang Quickdraw Achievement
 
-### Isa ang Quickdraw sa mga pinakamadaling makuhang achievement. Ilang hakbang lang ang kailangan. Para makuha ito, dapat mong isara ang isang issue / pull request sa loob ng 5 minuto mula nang buksan ito.
+### Isa ang Quickdraw sa mga achievement na pinakamadaling makuha. Ilang hakbang lang ang kailangan. Para makuha ito, dapat mong isara ang isang issue / pull request sa loob ng 5 minuto mula nang buksan ito.
 
 #### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
@@ -105,7 +105,7 @@
 
 ## Paano Makuha ang Yolo Achievement
 
-### Isa ang Yolo sa mga pinakamagandang achievement ng GitHub, at talagang nakakaganda ito sa iyong GitHub profile. Para makuha ito, kailangan mong mag-merge ng pull request nang walang review.
+### Isa ang Yolo sa pinakamagagandang achievement ng GitHub, at talagang nakapagpapaganda ito ng iyong GitHub profile. Para makuha ito, kailangan mong mag-merge ng pull request nang walang review.
 
 #### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
 
