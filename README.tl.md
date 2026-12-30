@@ -52,25 +52,25 @@
 
 # Paano Makakuha ng mga GitHub Achievement
 
-## Ituturo sa iyo ng gabay na ito, hakbang-hakbang, kung paano makakuha ng mga GitHub achievement.
+## Sa gabay na ito, matututuhan mo ang bawat hakbang sa pagkuha ng mga GitHub achievement.
 
 ### Mga Paalala:
 
-#### Paalala 1: Kung nahihirapan kang makakuha ng achievement, sundan ang hakbang-hakbang na tutorial sa seksiyon kung paano ito makukuha.
+#### Paalala 1: Kung nahihirapan kang makakuha ng achievement, maaari mong sundan ang detalyadong tutorial sa seksiyon ng bawat achievement.
 
-#### Paalala 2: May kasamang mga larawan ang lahat ng tutorial at ipinaliliwanag nang buo ang bawat hakbang.
+#### Paalala 2: May kasamang mga larawan ang lahat ng tutorial, at detalyado ang paliwanag sa bawat hakbang.
 
-#### Paalala 3: Kung may makita kang problema o bug, paki-[report](https://github.com/4xmen/Get-Github-Achievements/issues/new) ito sa amin at tulungan kaming mapahusay ang gabay.
+#### Paalala 3: Kung may makita kang problema o bug, mangyaring [iulat](https://github.com/4xmen/Get-Github-Achievements/issues/new) ito sa amin upang matulungan mo kaming pahusayin ang gabay.
 
 <br>
 
-# Mga Achievement at Pagpapakita ng mga Ito 🏅
+# Mga Achievement sa Iyong Profile 🏅
 
-#### Ang mga achievement ay mga pin na ibinibigay ng GitHub sa iyong account bilang gantimpala sa ilang partikular na aktibidad. Makikita ang mga ito sa iyong profile. Nagpapaganda ang mga ito ng iyong GitHub account at maaaring magpakita kung gaano ka kaaktibo.
+#### Ang mga achievement ay mga pin na iginagawad ng GitHub sa iyong account bilang gantimpala para sa ilang partikular na aktibidad. Makikita ang mga ito sa iyong profile. Nagbibigay ang mga ito ng magandang impresyon sa iyong GitHub account at maaaring magpakita kung gaano ka kaaktibo.
 
-#### Kung ayaw mong ipakita ang mga achievement sa iyong profile, maaari mo itong i-off sa iyong [profile settings](https://github.com/settings).
+#### Kung ayaw mong makita ang mga achievement sa iyong profile, maaari mong i-off ang pagpapakita ng mga ito sa iyong [profile settings](https://github.com/settings).
 
-#### Dito, ipapakita namin sa iyo nang hakbang-hakbang kung paano makuha ang mga GitHub Achievement pin :)
+#### Narito ang mga hakbang sa pagkuha ng mga GitHub Achievement pin :)
 
 <br>
 
@@ -87,9 +87,9 @@
 
 ## Paano Makuha ang Quickdraw Achievement
 
-### Isa ang Quickdraw sa mga achievement na pinakamadaling makuha. Ilang hakbang lang ang kailangan. Para makuha ito, dapat mong isara ang isang issue / pull request sa loob ng 5 minuto mula nang buksan ito.
+### Isa ang Quickdraw sa mga achievement na pinakamadaling makuha, at ilang hakbang lamang ang kailangan. Upang makuha ito, isara ang isang issue o pull request sa loob ng 5 minuto matapos itong buksan.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Para sa karagdagang tulong, i-click ang Paano Makuha button upang makita ang detalyadong tutorial para sa achievement na ito.
 
 <div align="center"><a href="assets/steps-tl/README.quickdraw-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
@@ -105,9 +105,9 @@
 
 ## Paano Makuha ang Yolo Achievement
 
-### Isa ang Yolo sa pinakamagagandang achievement ng GitHub, at talagang nakapagpapaganda ito ng iyong GitHub profile. Para makuha ito, kailangan mong mag-merge ng pull request nang walang review.
+### Isa ang Yolo sa pinakamagagandang achievement ng GitHub, at nakadaragdag ito sa ganda ng iyong GitHub profile. Upang makuha ito, kailangan mong mag-merge ng pull request na hindi dumaan sa review.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Para sa karagdagang tulong, i-click ang Paano Makuha button upang makita ang detalyadong tutorial para sa achievement na ito.
 
 <div align="center"><a href="assets/steps-tl/README.yolo-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
@@ -123,9 +123,9 @@
 
 ## Paano Makuha ang Galaxy Brain Achievement
 
-### Mas mahirap makuha ang Galaxy Brain kaysa sa naunang dalawang achievement dahil kailangan mo ng ibang GitHub user. Para makuha ito, sumagot ng mga tanong sa Q&A category ng Discussions ng isang pampublikong repository, at dapat mamarkahan bilang tinanggap na sagot (accepted answer) ang dalawa sa mga sagot mo.
+### Mas mahirap makuha ang Galaxy Brain kaysa sa naunang dalawang achievement dahil kailangan dito ang ibang GitHub user. Upang makuha ito, sumagot ng mga tanong sa Q&A category ng Discussions ng isang pampublikong repository. Kailangang mapili bilang accepted answer ang dalawa sa iyong mga sagot.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Para sa karagdagang tulong, i-click ang Paano Makuha button upang makita ang detalyadong tutorial para sa achievement na ito.
 
 <div align="center"><a href="assets/steps-tl/README.galaxy-brain-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
@@ -141,9 +141,9 @@
 
 ## Paano Makuha ang Pull Shark Achievement
 
-### Para makuha ang Pull Shark, kailangan mo ng 2 pull request na na-merge. Pagkatapos nito, makukuha mo ang Pull Shark badge.
+### Upang makuha ang Pull Shark badge, kailangang ma-merge ang 2 sa iyong mga pull request.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Para sa karagdagang tulong, i-click ang Paano Makuha button upang makita ang detalyadong tutorial para sa achievement na ito.
 
 <div align="center"><a href="assets/steps-tl/README.pull-shark-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
@@ -159,9 +159,9 @@
 
 ## Paano Makuha ang Starstruck Achievement
 
-### Simple lang makuha ang Starstruck at kaunti lang ang mga hakbang. Makukuha mo ito kapag umabot sa 16 na star ang isang repository sa iyong account. Kahit na-transfer lang ang repository, matatanggap mo pa rin ang badge.
+### Madaling makuha ang Starstruck at kaunti lamang ang mga hakbang. Makukuha mo ito kapag umabot sa 16 ang mga star ng isang repository sa iyong account. Matatanggap mo pa rin ang badge kahit inilipat lamang sa iyong account ang repository.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Para sa karagdagang tulong, i-click ang Paano Makuha button upang makita ang detalyadong tutorial para sa achievement na ito.
 
 <div align="center"><a href="assets/steps-tl/README.starstruck-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
@@ -177,9 +177,9 @@
 
 ## Paano Makuha ang Pair Extraordinaire Achievement
 
-### Makukuha mo ang Pair Extraordinaire badge kapag naging co-author ka sa isang pull request na na-merge.
+### Makukuha mo ang Pair Extraordinaire badge kapag na-merge ang isang pull request na ginawa mo kasama ang isang co-author.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Para sa karagdagang tulong, i-click ang Paano Makuha button upang makita ang detalyadong tutorial para sa achievement na ito.
 
 <div align="center"><a href="assets/steps-tl/README.pair-extraordinaire-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 <hr>
@@ -195,9 +195,9 @@
 
 ## Paano Makuha ang Public Sponsor Achievement
 
-### Kailangan mo lang mag-donate sa isang open-source contributor.
+### Kailangan mo lamang magbigay ng donasyon sa isang open-source contributor.
 
-#### - Kung kailangan mo pa ng tulong, i-click ang Paano Makuha button para sa hakbang-hakbang na tutorial kung paano makuha ang achievement na ito.
+#### - Para sa karagdagang tulong, i-click ang Paano Makuha button upang makita ang detalyadong tutorial para sa achievement na ito.
 
 <div align="center"><a href="assets/steps-tl/README.publicsponsor-tl.md"><img src="assets/img/btn-tl.png" alt="Paano makuha"></a></div>
 
@@ -205,7 +205,7 @@
 
 <br>
 
-# Mga Achievement na Sinusubukan Pa ⏳
+# Mga Achievement na Sinusubok Pa ⏳
 
 <br>
 
@@ -216,7 +216,7 @@
 
 ## Heart On Your Sleeve
 
-### Sinusubukan pa ang "Heart On Your Sleeve" achievement badge. Pagkatapos ng opisyal na release, maglalagay kami ng hakbang-hakbang na tutorial kung paano ito makukuha.
+### Kasalukuyan pang sinusubok ang "Heart On Your Sleeve" achievement badge. Maglalathala kami ng detalyadong tutorial kapag opisyal na itong inilabas.
 
 <hr>
 <br>
@@ -228,7 +228,7 @@
 
 ## Open Sourcerer
 
-### Sinusubukan pa ang "Open Sourcerer" achievement badge. Pagkatapos ng opisyal na release, maglalagay kami ng hakbang-hakbang na tutorial kung paano ito makukuha.
+### Kasalukuyan pang sinusubok ang "Open Sourcerer" achievement badge. Maglalathala kami ng detalyadong tutorial kapag opisyal na itong inilabas.
 
 <hr>
 <br>
@@ -246,7 +246,7 @@
 
 ## Mars 2020 Contributor
 
-### Nag-ambag ng code sa isang repository na ginamit sa Mars 2020 Helicopter Mission.
+### Iginawad sa mga nag-ambag ng code sa isang repository na ginamit sa Mars 2020 Helicopter Mission.
 
 <hr>
 
@@ -259,7 +259,7 @@
 
 ## Arctic Code Vault Contributor
 
-### Nag-ambag ng code sa isang repository na kasama sa 2020 GitHub Archive Program.
+### Iginawad sa mga nag-ambag ng code sa isang repository na kabilang sa 2020 GitHub Archive Program.
 
 <hr>
 
@@ -269,9 +269,9 @@
 
 <br>
 
-#### Nakadepende ang hitsura ng ilang achievement sa pinili mong Emoji Skin Tone.
+#### Nag-iiba ang hitsura ng ilang achievement ayon sa napili mong Emoji Skin Tone.
 
-#### Maaari mong palitan ang gusto mong Skin Tone sa [appearance settings](https://github.com/settings/appearance).
+#### Maaari mong baguhin ang iyong Skin Tone sa [appearance settings](https://github.com/settings/appearance).
 
 <hr>
 
@@ -298,23 +298,23 @@
 |                                                                                                                                                          Badge                                                                                                                                                           |          Pangalan          |                                                            Paano makuha                                                           |
 |:------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:--------------------------:|:---------------------------------------------------------------------------------------------------------------------------------:|
 |                       ![pro-black](https://user-images.githubusercontent.com/65187002/173065669-d1fdb5a7-8895-43cc-8dea-72a511a37e86.svg#gh-light-mode-only) ![pro-white](https://user-images.githubusercontent.com/65187002/173065531-57dbf8b1-7eb7-4d46-81bf-f2d18c7c9112.svg#gh-dark-mode-only)                       |            Pro             |         Gumamit ng [GitHub Pro](https://docs.github.com/en/get-started/learning-about-github/githubs-products#github-pro)         |
-|   ![developer-program-member-dark](https://user-images.githubusercontent.com/65187002/173079579-3c393d22-7a13-4e7d-87b8-341fb613d52b.svg#gh-dark-mode-only)![developer-program-member-light](https://user-images.githubusercontent.com/65187002/173079614-33f43a97-1cc2-4228-85e3-ef43836e17c2.svg#gh-light-mode-only)   |  Developer Program Member  | Maging rehistradong miyembro ng [GitHub Developer Program](https://docs.github.com/en/developers/overview/github-developer-program) |
-| ![security-bug-bounty-hunter-dark](https://user-images.githubusercontent.com/65187002/173081624-93e3cf1f-50b7-45a4-82b7-1954f66368b9.svg#gh-dark-mode-only)![security-bug-bounty-hunter-light](https://user-images.githubusercontent.com/65187002/173081657-e500d72c-9247-44c2-a3d3-2deff30e1ae7.svg#gh-light-mode-only) | Security Bug Bounty Hunter |               Tumulong sa paghahanap ng mga security vulnerability sa [GitHub Security](https://bounty.github.com/)               |
-|       ![github-campus-expert-dark](https://user-images.githubusercontent.com/65187002/173082819-b3625c23-bfd6-4492-b828-56ed91c45f52.svg#gh-dark-mode-only)![github-campus-expert-light](https://user-images.githubusercontent.com/65187002/173082836-08be81fe-13b7-4acf-9096-e5241d76f237.svg#gh-light-mode-only)       |    GitHub Campus Expert    |                              Sumali sa [GitHub Campus Program](https://education.github.com/experts)                              |
-|   ![security-advisory-credit-dark](https://user-images.githubusercontent.com/65187002/173084051-79a0a626-1c1a-4d60-afdf-50ad001d7b21.svg#gh-dark-mode-only)![security-advisory-credit-light](https://user-images.githubusercontent.com/65187002/173084071-5f321da2-b2a9-490b-a524-1b21fa384d7e.svg#gh-light-mode-only)   |  Security advisory credit  |            Matanggap ang security advisory na isinumite mo sa [GitHub Advisory Database](https://github.com/advisories)           |
+|   ![developer-program-member-dark](https://user-images.githubusercontent.com/65187002/173079579-3c393d22-7a13-4e7d-87b8-341fb613d52b.svg#gh-dark-mode-only)![developer-program-member-light](https://user-images.githubusercontent.com/65187002/173079614-33f43a97-1cc2-4228-85e3-ef43836e17c2.svg#gh-light-mode-only)   |  Developer Program Member  | Magparehistro bilang miyembro ng [GitHub Developer Program](https://docs.github.com/en/developers/overview/github-developer-program) |
+| ![security-bug-bounty-hunter-dark](https://user-images.githubusercontent.com/65187002/173081624-93e3cf1f-50b7-45a4-82b7-1954f66368b9.svg#gh-dark-mode-only)![security-bug-bounty-hunter-light](https://user-images.githubusercontent.com/65187002/173081657-e500d72c-9247-44c2-a3d3-2deff30e1ae7.svg#gh-light-mode-only) | Security Bug Bounty Hunter |               Tumulong sa pagtuklas ng mga security vulnerability sa [GitHub Security](https://bounty.github.com/)               |
+|       ![github-campus-expert-dark](https://user-images.githubusercontent.com/65187002/173082819-b3625c23-bfd6-4492-b828-56ed91c45f52.svg#gh-dark-mode-only)![github-campus-expert-light](https://user-images.githubusercontent.com/65187002/173082836-08be81fe-13b7-4acf-9096-e5241d76f237.svg#gh-light-mode-only)       |    GitHub Campus Expert    |                              Lumahok sa [GitHub Campus Program](https://education.github.com/experts)                              |
+|   ![security-advisory-credit-dark](https://user-images.githubusercontent.com/65187002/173084051-79a0a626-1c1a-4d60-afdf-50ad001d7b21.svg#gh-dark-mode-only)![security-advisory-credit-light](https://user-images.githubusercontent.com/65187002/173084071-5f321da2-b2a9-490b-a524-1b21fa384d7e.svg#gh-light-mode-only)   |  Security advisory credit  |            Magkaroon ng security advisory na tinanggap sa [GitHub Advisory Database](https://github.com/advisories)           |
 
-# Mahalaga ang pagiging patas at pagsunod sa mga patakaran 🏁
-
-<br>
-
-#### Layunin lang ng repository na ito na ituro kung paano makakuha ng mga GitHub achievement. Igalang ang mga patakaran at community guidelines ng GitHub. Sikaping maging aktibo sa GitHub community at iwasang sumali sa aming proyekto para lang makakuha ng mga GitHub achievement. Labag ito sa aming kagustuhan at sa mga patakaran ng GitHub. Sundin ang mga patakarang ito at sikaping mag-ambag nang patas sa GitHub at sa mga proyekto para sama-sama tayong makabuo ng mas mahusay na community sa GitHub.
-
-#### Gamitin ang gabay na ito para matutunan kung paano makakuha ng mga achievement, at igalang ang aming mga tuntunin pagkatapos. Sikaping sumali sa mga proyekto at makuha ang mga achievement na ito nang patas para makabuo ng mas malusog at mas pantay na community sa <a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service">GitHub</a>.
-
-# Karagdagang impormasyon ℹ
+# Mahalaga ang Pagiging Patas at ang Pagsunod sa mga Patakaran 🏁
 
 <br>
 
-#### Makakakita ka ng higit pang impormasyon tungkol sa mga GitHub Badge sa [link](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#displaying-badges-on-your-profile) na ito.
+#### Layunin lamang ng repository na ito na ituro kung paano makakuha ng mga GitHub achievement. Mangyaring igalang ang mga patakaran at community guidelines ng GitHub. Sikaping maging aktibo sa komunidad ng GitHub, at iwasang makilahok sa aming proyekto para lamang makakuha ng mga achievement. Taliwas ito sa aming hangarin at sa mga patakaran ng GitHub. Mangyaring sundin ang mga patakarang ito at sikaping mag-ambag nang patas sa GitHub at sa mga proyekto upang sama-sama nating mapabuti ang komunidad ng GitHub.
+
+#### Gamitin ang gabay na ito upang matutuhan kung paano makakuha ng mga achievement, at igalang ang aming mga tuntunin pagkatapos. Sikaping makilahok sa mga proyekto at makuha ang mga achievement sa patas na paraan upang makabuo tayo ng mas maayos at mas pantay na komunidad sa <a href="https://docs.github.com/en/site-policy/github-terms/github-terms-of-service">GitHub</a>.
+
+# Karagdagang Impormasyon ℹ
+
+<br>
+
+#### Para sa higit pang impormasyon tungkol sa mga GitHub badge, bisitahin ang [link](https://docs.github.com/en/account-and-profile/setting-up-and-managing-your-github-profile/customizing-your-profile/personalizing-your-profile#displaying-badges-on-your-profile) na ito.
 
 <br>
