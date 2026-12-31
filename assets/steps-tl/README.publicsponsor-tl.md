@@ -26,7 +26,7 @@
 <img width="700" src="../img/public-sponsor/sponsor-step3.png" alt="public-sponsor-step3.png">
 </div>
 
-### 4. Punan ang form para sa pagbabayad. Kapag nakapagbayad ka na, makikita mo ang badge sa iyong profile. (Sa Beta version, 30 bansa pa lamang ang may paraan ng pagbabayad sa ngayon.)
+### 4. Punan ang form para sa pagbabayad. Kapag nakapagbayad ka na, makikita mo ang badge sa iyong profile.
 
 <div align="center">
 <img width="700" src="../img/public-sponsor/sponsor-step4.png" alt="public-sponsor-step4.png">

@@ -52,7 +52,7 @@
 <img width="700" src="../img/yolo/yolo-step7.png" alt="yolo-step7.png">
 </div>
 
-### 8. Tiyaking naidagdag na ang iyong Reviewer, pagkatapos ay i-click ang Merge pull request.
+### 8. Tiyaking naidagdag na ang iyong Reviewer, pagkatapos ay i-click ang Merge pull request bago pa niya ito i-review.
 
 <div align="center">
 <img width="700" src="../img/yolo/yolo-step8.png" alt="yolo-step8.png">
