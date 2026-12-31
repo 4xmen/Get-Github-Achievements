@@ -176,7 +176,7 @@
 
 ## How to Get Pair Extraordinaire Achievement
 
-### You can earn the pair extraordinaire badge by co-authoring a pull request that then gets merged.
+### You can earn Pair Extraordinaire by co-authoring a commit with another contributor and getting that commit merged through a pull request.
 
 #### - If you need more help, click on the How to Get button to get a step-by-step tutorial on how to get this achievement.
 
