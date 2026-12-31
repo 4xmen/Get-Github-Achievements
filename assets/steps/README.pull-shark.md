@@ -21,13 +21,13 @@
 <img width="700" src="../img/pull-shark/pull-step2.png" alt="pull-shark-step2.png">
 </div>
 
-### 3. Click the Create pull request button.
+### 3. Click the New pull request button.
 
 <div align="center">
 <img width="700" src="../img/pull-shark/pull-step3.png" alt="pull-shark-step3.png">
 </div>
 
-### 4. Submit your pull request and wait for the repository maintainer to merge it.
+### 4. Check your changes, click the Create pull request button to submit them, and wait for the repository maintainer to merge your pull request.
 #### - You need 2 merged pull requests to get the Pull Shark achievement.
 
 <div align="center">
