@@ -8,7 +8,7 @@
 
 <hr>
 
-## How to co-author a commit in GitHub Desktop
+## How to get the Pair Extraordinaire GitHub achievement step by step
 
 ### 1. Open [GitHub Desktop](https://desktop.github.com/) and choose **Add an Existing Repository from your local drive**. If you've already opened the project in Desktop, skip to step 3.
 
@@ -36,7 +36,7 @@
 </div>
 
 
-### 5. Click **Publish branch** (or **Push origin** for a published branch), then [open a pull request](https://docs.github.com/en/desktop/working-with-your-remote-repository-on-github-or-github-enterprise/creating-an-issue-or-pull-request-from-github-desktop). Follow the project's review process. The **Assignees** field shown below is optional and does not give anyone commit credit.
+### 5. Click **Publish branch** (or **Push origin** for a published branch), then [open a pull request](https://docs.github.com/en/desktop/working-with-your-remote-repository-on-github-or-github-enterprise/creating-an-issue-or-pull-request-from-github-desktop). Follow the project's review process. When it's ready, click **Merge pull request**. The **Assignees** field shown below is optional and does not give anyone commit credit.
 
 <div align="center">
 <img width="700" src="../img/pair-extraordinaire/pair-step5.png" alt="pair-extraordinaire-step5.png">
